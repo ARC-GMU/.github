@@ -17,10 +17,11 @@ The RDC Team is currently focused on developing collaborative autonomous systems
 | :--- | :--- | :--- |
 | **Meah Chambers** | Team Lead | [mchamb3@gmu.edu](mailto:mchamb3@gmu.edu) |
 | **Logan Teyema** | Ground Team Lead | [lteyema@gmu.edu](mailto:lteyema@gmu.edu) |
-| **Gagan Manjunatha** | GitHub Guy | [gmanjuna@gmu.edu](mailto:gmanjuna@gmu.edu) |
-| **Luis Anchundia** | Electrical Guy | [lanchund@gmu.edu](mailto:lanchund@gmu.edu) |
+| **Gagan Manjunatha** | Software Lead | [gmanjuna@gmu.edu](mailto:gmanjuna@gmu.edu) |
+| **Luis Anchundia** | Electrical Lead | [lanchund@gmu.edu](mailto:lanchund@gmu.edu) |
 | **Johnathan L Lyles** | Raytheon Mentor | [jlyles@rtx.com](mailto:jlyles@rtx.com)  |
 | **Dr. Cameron Nowzari** | Faculty Advisor | [cnowzari@gmu.edu](mailto:cnowzari@gmu.edu) |
+| **Thomas Fletcher** | Mascot | [tfletch@gmu.edu](mailto:tfletch@gmu.edu) |
 
 ## What We Do
 We make drones fly. We make drones land. We make drones see. We make drones think.
