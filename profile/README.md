@@ -31,7 +31,3 @@ Interested in joining the RDC team? We are looking for members who are intereste
 
 1. **Read Our Docs**
 2. **Join our Slack** (Invite only. Email Meah Chambers for invite).
-
-
-## Quick Links
-- [RDC Rules (PDF)](../assets/2526%20Rules%20v0.3%20-%20Operation%20Touchdown.pdf)
