@@ -1,16 +1,16 @@
-# George Mason University - Raytheon Drone Competition (RDC)
+# George Mason University - Autonomous Robotics Club (ARC)
 
-Welcome to the GitHub Organization of the **Raytheon Drone Competition (RDC)** team at George Mason University.
+Welcome to the GitHub Organization of the **Autonomous Robotics Club (ARC)** at George Mason University.
 
 ## About the Team
-The RDC Team is currently focused on developing collaborative autonomous systems for the **2025-2026 Raytheon Autonomous Vehicle Competition (AVC)**.
+The ARC Team is currently focused on developing collaborative autonomous systems for the **2026-2027 Raytheon Autonomous Vehicle Competition (RAVC)**.
 
-- **Mission:** To design, integrate, and test an autonomous UAV and UGV system capable of collaborative target identification and dynamic landing in GPS-denied environments.
-- **Location:** MARC @George Mason University, Fairfax, VA.
+- **Mission:** To help students learn robotics, collaborate in a multi-disciplinary team, and connect with mentors.
+- **Location:** MARC @ George Mason University, Fairfax, VA.
 - **Meeting Times:**
-    - Tuesdays: 2:00 PM - 4:00 PM
-    - Thursdays: 2:00 PM - 4:00 PM
-    - Fridays: 1:00 PM - 4:30 PM
+    - Tuesday: 2:00 PM - 4:00 PM
+    - Thursday: 2:00 PM - 4:00 PM
+    - Friday: 2:00 PM - 4:00 PM
 
 ## Team
 | Name | Role | Contact |
